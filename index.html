@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="BLG 经典战役回顾站：整理 Bilibili Gaming 在 LPL、MSI 与全球总决赛中的代表性系列赛。"
+    />
+    <title>BLG 经典战役回顾</title>
+    <link rel="preload" href="assets/hero-arena.png" as="image" />
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="nav" aria-label="主导航">
+        <a class="brand" href="#top" aria-label="BLG 经典战役回顾首页">
+          <span class="brand-mark">BLG</span>
+          <span class="brand-copy">经典战役回顾</span>
+        </a>
+        <div class="nav-links">
+          <a href="#battles">战役</a>
+          <a href="#timeline">时间线</a>
+          <a href="#sources">资料</a>
+        </div>
+      </nav>
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-image" src="assets/hero-arena.png" alt="电竞舞台蓝粉灯光与五人剪影" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Bilibili Gaming / League of Legends</p>
+          <h1 id="hero-title">BLG 经典战役回顾</h1>
+          <p class="hero-lead">
+            从釜山五局掀翻 Gen.G，到伦敦总决赛把 BO5 拉满，重看这支队伍如何把凶悍进攻、边线压制和团战执行写进 LPL 记忆。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#battles">查看战役</a>
+            <a class="ghost-action" href="#timeline">赛季脉络</a>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="snapshot" aria-label="站点摘要">
+        <div>
+          <strong id="battle-count">0</strong>
+          <span>场经典 BO5</span>
+        </div>
+        <div>
+          <strong>2023-2024</strong>
+          <span>高光周期</span>
+        </div>
+        <div>
+          <strong>LPL / MSI / Worlds</strong>
+          <span>三条主线</span>
+        </div>
+      </section>
+
+      <section class="section-head" id="battles">
+        <p class="eyebrow">Match Archive</p>
+        <h2>战役档案</h2>
+        <p>
+          每张卡片聚焦一场系列赛的背景、比分、关键词和回顾角度，适合后续扩展成完整长文或视频复盘。
+        </p>
+      </section>
+
+      <section class="filters" aria-label="赛事筛选">
+        <button class="filter-button is-active" type="button" data-filter="all">全部</button>
+        <button class="filter-button" type="button" data-filter="Worlds">全球总决赛</button>
+        <button class="filter-button" type="button" data-filter="MSI">MSI</button>
+        <button class="filter-button" type="button" data-filter="LPL">LPL</button>
+      </section>
+
+      <section class="battle-grid" id="battle-grid" aria-live="polite"></section>
+
+      <section class="timeline-section" id="timeline" aria-labelledby="timeline-title">
+        <div class="section-head">
+          <p class="eyebrow">Season Flow</p>
+          <h2 id="timeline-title">从挑战者到决赛席</h2>
+          <p>
+            BLG 的这段高光并不是单点爆发，而是多次关键 BO5 串起的成长曲线。
+          </p>
+        </div>
+        <ol class="timeline" id="timeline-list"></ol>
+      </section>
+
+      <section class="sources" id="sources" aria-labelledby="sources-title">
+        <div>
+          <p class="eyebrow">Sources</p>
+          <h2 id="sources-title">资料来源</h2>
+          <p>
+            首版以公开赛果资料整理为主，后续建议接入逐局 BP、经济曲线、赛后采访和官方视频链接。
+          </p>
+        </div>
+        <ul>
+          <li><a href="https://lolesports.com/schedule?leagues=worlds" target="_blank" rel="noreferrer">LoL Esports 全球总决赛赛程</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/2023_League_of_Legends_World_Championship" target="_blank" rel="noreferrer">2023 League of Legends World Championship</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/2024_League_of_Legends_World_Championship" target="_blank" rel="noreferrer">2024 League of Legends World Championship</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/2024_LPL_season" target="_blank" rel="noreferrer">2024 LPL season</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>BLG 经典战役回顾</span>
+      <a href="#top">返回顶部</a>
+    </footer>
+
+    <script src="src/app.js"></script>
+  </body>
+</html>

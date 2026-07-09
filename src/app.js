@@ -1,5 +1,6 @@
 const battles = [
   {
+    slug: "2023-worlds-gen-g",
     date: "2023-11-03",
     tournament: "Worlds",
     stage: "2023 全球总决赛四分之一决赛",
@@ -16,8 +17,28 @@ const battles = [
     imageCaption: "2023 Worlds 四分之一决赛第五局现场画面，BLG 最终 3:2 淘汰 Gen.G。",
     sourceLabel: "图片来源：ESTNN",
     sourceUrl: "https://estnn.com/gen-g-vs-blg-worlds-2023-quarterfinals-recap/",
+    detail:
+      "Gen.G 带着 LCK 一号种子和瑞士轮全胜的光环进入淘汰赛。BLG 在系列赛中先声夺人，又被对手拖入决胜局，最终靠更果断的开团和边线压力拿下第五局。",
+    moments: ["前两局 BLG 打出进攻节奏，让系列赛不再按外界预期展开。", "Gen.G 追平比分后，BLG 在第五局没有退回保守打法，继续围绕先手和资源交换施压。", "这场胜利让 BLG 连续两届国际赛面对 LCK 强敌都有了标志性战果。"],
+    gallery: [
+      {
+        src: "https://media.estnn.com/main/2023/11/gen-vs-blg-game-5-800x440.png",
+        alt: "BLG 与 Gen.G 第五局比赛画面",
+        caption: "第五局关键画面",
+        source: "ESTNN",
+        url: "https://estnn.com/gen-g-vs-blg-worlds-2023-quarterfinals-recap/",
+      },
+      {
+        src: "https://media.estnn.com/main/2023/09/Bilibili-Gaming.jpg",
+        alt: "BLG 2023 全球总决赛阵容图",
+        caption: "2023 Worlds 前的 BLG 阵容图",
+        source: "ESTNN",
+        url: "https://estnn.com/bilibili-gaming-preview-worlds-2023/",
+      },
+    ],
   },
   {
+    slug: "2024-lpl-spring-tes",
     date: "2024-04-20",
     tournament: "LPL",
     stage: "2024 LPL 春季赛决赛",
@@ -34,8 +55,35 @@ const battles = [
     imageCaption: "2024 LPL 春季赛决赛夺冠现场，BLG 3:1 击败 TES 后捧起银龙杯。",
     sourceLabel: "图片来源：21财经",
     sourceUrl: "https://m.21jingji.com/article/20240422/herald/07c4199f871d7e276ac7909aa34c53e2_zaker.html",
+    detail:
+      "BLG 在 2024 春季赛把常规赛压制力带进决赛。面对同样拥有明星中下双核的 TES，BLG 用更稳定的前中期联动和团战落点收下队史第一座 LPL 冠军。",
+    moments: ["决赛开始前，外界重点关注 knight 与 JackeyLove 所在队伍之间的正面碰撞。", "BLG 通过更主动的资源控制和更少的中期失误，逐渐把系列赛节奏拉向自己熟悉的方向。", "首冠让 BLG 的赛季目标从国内争冠升级为国际赛争冠。"],
+    gallery: [
+      {
+        src: "https://ocmsmedia.sfccn.com/vod-4310da/image/default/BDBCAB78D1BB476DA5FE3B3ACB3EA108-6-2.jpeg",
+        alt: "BLG 捧起 2024 LPL 春季赛冠军奖杯",
+        caption: "BLG 捧起队史首座 LPL 冠军奖杯",
+        source: "21财经",
+        url: "https://m.21jingji.com/article/20240422/herald/07c4199f871d7e276ac7909aa34c53e2_zaker.html",
+      },
+      {
+        src: "https://ocmsmedia.sfccn.com/vod-4310da/image/default/F3A00BF41632453C91FB485D66E06607-6-2.jpeg",
+        alt: "2024 LPL 春决场馆与舞台",
+        caption: "佛山春决现场与舞台",
+        source: "21财经",
+        url: "https://m.21jingji.com/article/20240422/herald/07c4199f871d7e276ac7909aa34c53e2_zaker.html",
+      },
+      {
+        src: "https://ocmsmedia.sfccn.com/vod-4310da/image/default/D4557FDD31C848F0B5393F1136F0DE8E-6-2.jpeg",
+        alt: "2024 LPL 春决现场观众与舞台",
+        caption: "春决现场氛围",
+        source: "21财经",
+        url: "https://m.21jingji.com/article/20240422/herald/07c4199f871d7e276ac7909aa34c53e2_zaker.html",
+      },
+    ],
   },
   {
+    slug: "2024-msi-t1-upper",
     date: "2024-05-12",
     tournament: "MSI",
     stage: "2024 MSI 胜者组第二轮",
@@ -52,8 +100,35 @@ const battles = [
     imageCaption: "2024 MSI 胜者组第二轮后，Bin 以手势回应 BLG 3:1 战胜 T1。",
     sourceLabel: "图片来源：Inven",
     sourceUrl: "https://www.inven.co.kr/webzine/news/?news=295547",
+    detail:
+      "这一轮的意义不只是晋级。T1 是 2023 全球总决赛冠军，BLG 在胜者组正面打出 3:1，证明自己不是只会在国内压制，而是能在国际 BO5 中保持强度。",
+    moments: ["BLG 没有等待 T1 犯错，而是主动用对线和转线扩大领先。", "Bin 的赛后手势成为这场系列赛最具传播度的画面。", "胜者组获胜让 BLG 获得更高容错，也让两队在 MSI 后段再次相遇。"],
+    gallery: [
+      {
+        src: "https://static.inven.co.kr/column/2024/05/12/news/i1907273177.jpg",
+        alt: "Bin 赛后比出 3 比 1 手势",
+        caption: "Bin 赛后回应比分",
+        source: "Inven",
+        url: "https://www.inven.co.kr/webzine/news/?news=295547",
+      },
+      {
+        src: "https://www.team-aaa.com/upload/admin/LoL/Competition/MSI/2024/blg22msi2024.jpg",
+        alt: "2024 MSI BLG 对阵 T1 的比赛画面",
+        caption: "MSI 期间 BLG 对阵 T1 的现场画面",
+        source: "team-aAa",
+        url: "https://www.team-aaa.com/fr/actualite/msi-t1-vs-blg-1_132050",
+      },
+      {
+        src: "https://x0.ifengimg.com/res/2024/69665AE14A4126F0E8619292471140108CE377DC_size202_w960_h635.jpg",
+        alt: "2024 MSI BLG 选手登场或比赛现场",
+        caption: "MSI 赛场中的 BLG",
+        source: "凤凰网",
+        url: "https://i.ifeng.com/c/8ZlI5V9anTc",
+      },
+    ],
   },
   {
+    slug: "2024-msi-t1-lower",
     date: "2024-05-18",
     tournament: "MSI",
     stage: "2024 MSI 败者组决赛",
@@ -70,8 +145,35 @@ const battles = [
     imageCaption: "2024 MSI 败者组决赛现场，BLG 3:2 再胜 T1 晋级总决赛。",
     sourceLabel: "图片来源：team-aAa",
     sourceUrl: "https://www.team-aaa.com/fr/actualite/msi-t1-vs-blg-1_132050",
+    detail:
+      "败者组决赛是更残酷的一次重逢。T1 已经从败者组打回焦点舞台，BLG 则需要证明上一轮不是偶然。双方打满五局后，BLG 再次击败 T1，完成 MSI 双杀。",
+    moments: ["系列赛被拖入决胜局后，BLG 仍然围绕强开与边线压力寻找主动权。", "这场胜利让 BLG 进入 MSI 总决赛，也让中韩对抗的话题被推到最高点。", "对 T1 的连续 BO5 胜利，是 BLG 2024 年最硬的国际赛成绩之一。"],
+    gallery: [
+      {
+        src: "https://www.team-aaa.com/upload/admin/LoL/Competition/MSI/2024/blg11msi2024.jpg",
+        alt: "BLG 对阵 T1 的 MSI 比赛现场",
+        caption: "败者组决赛现场图",
+        source: "team-aAa",
+        url: "https://www.team-aaa.com/fr/actualite/msi-t1-vs-blg-1_132050",
+      },
+      {
+        src: "https://www.team-aaa.com/upload/admin/LoL/Competition/MSI/2024/blg33msi2024.jpg",
+        alt: "BLG 与 T1 系列赛中的比赛画面",
+        caption: "系列赛中局面推进",
+        source: "team-aAa",
+        url: "https://www.team-aaa.com/fr/actualite/msi-t1-vs-blg-1_132050",
+      },
+      {
+        src: "https://www.team-aaa.com/upload/admin/LoL/Competition/MSI/2024/blg55msi2024.jpg",
+        alt: "BLG 与 T1 第五局相关比赛画面",
+        caption: "决胜局相关画面",
+        source: "team-aAa",
+        url: "https://www.team-aaa.com/fr/actualite/msi-t1-vs-blg-1_132050",
+      },
+    ],
   },
   {
+    slug: "2024-lpl-summer-wbg",
     date: "2024-08-30",
     tournament: "LPL",
     stage: "2024 LPL 夏季赛决赛",
@@ -88,8 +190,28 @@ const battles = [
     imageCaption: "2024 LPL 夏季赛决赛捧杯现场，BLG 3:0 横扫 WBG 完成春夏连冠。",
     sourceLabel: "图片来源：GosuGamers",
     sourceUrl: "https://www.gosugamers.net/lol/news/72885-league-of-legends-bilibili-gaming-overpowers-weibo-gaming-to-seize-2024-lpl-championship-title",
+    detail:
+      "夏季赛决赛是 BLG 对全年统治力的收束。3:0 横扫 WBG 让他们带着 LPL 一号种子的身份进入全球总决赛，也让春夏双冠成为队史年度标签。",
+    moments: ["BLG 没有把决赛拖成长局消耗，而是用横扫把差距直接写在比分上。", "春夏连冠意味着他们在国内赛程中完成了稳定性证明。", "以一号种子身份进入世界赛后，BLG 的目标自然变成冲击召唤师杯。"],
+    gallery: [
+      {
+        src: "https://static.gosugamers.net/7c/06/95/2b9802ceb734562170e9d31c4429093b41f7196575899f7d347fc45d8c.webp?w=1600",
+        alt: "BLG 2024 LPL 夏季赛夺冠合影",
+        caption: "BLG 捧起夏季赛冠军奖杯",
+        source: "GosuGamers",
+        url: "https://www.gosugamers.net/lol/news/72885-league-of-legends-bilibili-gaming-overpowers-weibo-gaming-to-seize-2024-lpl-championship-title",
+      },
+      {
+        src: "https://www.hotspawn.com/app/uploads/2024/10/FaJxhfaWAAEQqrT.jpg",
+        alt: "BLG 选手在 2024 年赛季后段的舞台图",
+        caption: "同一赛季 BLG 的国际赛舞台形象",
+        source: "Hotspawn",
+        url: "https://www.hotspawn.com/league-of-legends/news/worlds-2024-blg-sweeps-weibo-to-advance-to-grand-finals",
+      },
+    ],
   },
   {
+    slug: "2024-worlds-hle",
     date: "2024-10-18",
     tournament: "Worlds",
     stage: "2024 全球总决赛四分之一决赛",
@@ -101,13 +223,40 @@ const battles = [
       "面对 HLE，BLG 用更稳定的中后期团战和资源置换完成晋级，延续了他们在世界赛淘汰赛面对 LCK 强敌的硬度。",
     tags: ["LCK 一号种子", "四强", "淘汰赛"],
     note: "这场胜利把 BLG 的伦敦之路真正推入冠军竞争区。",
-    image: "https://stat1-mlycdn.bmyy520.com/lol/Content/images/uploaded/news/1d72e90d-52e0-4a0f-b6b5-4505d93d1bf5.jpg",
-    imageAlt: "2024 全球总决赛四分之一决赛 BLG 对阵 HLE 的比赛画面",
-    imageCaption: "2024 Worlds 四分之一决赛现场画面，BLG 3:1 淘汰 HLE。",
-    sourceLabel: "图片来源：EsportsBet",
-    sourceUrl: "https://esportsbet.io/news/lol/breaking/details/Global/24753/IS-ANYONE-UNDERESTIMATING-ME-ELKS-DESPERATE-KAISA-PERFORMANCE-DAZZLES-THE-AUDIENCE-AS-BLG-ELIMINATES-LCK-SUMMER-CHAMPION-HLE-TO-ADVANCE-TO-THE-SEMIFINALS/",
+    image: "https://cdn.gameleap.com/images/articles/art_dCO3Jbky8H/feature/0.75x.webp",
+    imageAlt: "2024 全球总决赛四分之一决赛 HLE 对阵 BLG 的对阵海报",
+    imageCaption: "2024 Worlds 四分之一决赛 HLE vs BLG 赛前图，BLG 最终 3:1 晋级。",
+    sourceLabel: "图片来源：GameLeap",
+    sourceUrl: "https://www.gameleap.com/articles/lol-worlds-2024-quarterfinals-hle-vs-blg-match-results",
+    detail:
+      "HLE 以 LCK 夏季赛冠军身份进入世界赛淘汰赛，BLG 则背负 LPL 一号种子的期待。3:1 的结果让 BLG 连续两年在 Worlds 淘汰赛击败韩国顶级种子。",
+    moments: ["BLG 在中后期资源交换中保持耐心，没有被 HLE 拖入完全失控的节奏。", "Elk 的关键输出和团队团战站位，让 BLG 在系列赛后段逐渐拉开差距。", "这场胜利让 BLG 再次进入 Worlds 四强，也强化了他们面对 LCK 一号种子的心理优势。"],
+    gallery: [
+      {
+        src: "https://cdn.gameleap.com/images/articles/art_dCO3Jbky8H/feature/0.75x.webp",
+        alt: "HLE 对阵 BLG 的 Worlds 2024 四分之一决赛海报",
+        caption: "HLE vs BLG 四分之一决赛赛前图",
+        source: "GameLeap",
+        url: "https://www.gameleap.com/articles/lol-worlds-2024-quarterfinals-hle-vs-blg-match-results",
+      },
+      {
+        src: "https://stat1-mlycdn.bmyy520.com/lol/Content/images/uploaded/news/1d72e90d-52e0-4a0f-b6b5-4505d93d1bf5.jpg",
+        alt: "BLG 对阵 HLE 的比赛相关画面",
+        caption: "BLG 淘汰 HLE 的赛后报道配图",
+        source: "EsportsBet",
+        url: "https://esportsbet.io/news/lol/breaking/details/Global/24753/IS-ANYONE-UNDERESTIMATING-ME-ELKS-DESPERATE-KAISA-PERFORMANCE-DAZZLES-THE-AUDIENCE-AS-BLG-ELIMINATES-LCK-SUMMER-CHAMPION-HLE-TO-ADVANCE-TO-THE-SEMIFINALS/",
+      },
+      {
+        src: "https://www.hotspawn.com/app/uploads/2024/10/FaJxhfaWAAEQqrT.jpg",
+        alt: "BLG 在 2024 全球总决赛阶段的舞台图",
+        caption: "同一届 Worlds 中 BLG 的舞台图",
+        source: "Hotspawn",
+        url: "https://www.hotspawn.com/league-of-legends/news/worlds-2024-blg-sweeps-weibo-to-advance-to-grand-finals",
+      },
+    ],
   },
   {
+    slug: "2024-worlds-wbg",
     date: "2024-10-26",
     tournament: "Worlds",
     stage: "2024 全球总决赛半决赛",
@@ -119,13 +268,40 @@ const battles = [
       "半决赛再遇 WBG，BLG 以 3:0 结束系列赛，队史首次站上全球总决赛决赛舞台。",
     tags: ["队史首次", "决赛席位", "横扫"],
     note: "这是 BLG 俱乐部历史上最重要的晋级战之一。",
-    image: "https://static.inven.co.kr/column/2024/10/26/news/i1433972387.jpg",
-    imageAlt: "2024 全球总决赛半决赛前 BLG 与 WBG 选手在比赛席交流",
-    imageCaption: "2024 Worlds 半决赛前瞻现场图，BLG 随后 3:0 击败 WBG 晋级决赛。",
-    sourceLabel: "图片来源：Inven",
-    sourceUrl: "https://www.inven.co.kr/webzine/news/?news=300306",
+    image: "https://www.hotspawn.com/app/uploads/2024/10/BLG-Advance-to-Finals.jpg",
+    imageAlt: "BLG 晋级 2024 全球总决赛决赛的报道配图",
+    imageCaption: "2024 Worlds 半决赛后，BLG 3:0 击败 WBG 晋级决赛。",
+    sourceLabel: "图片来源：Hotspawn",
+    sourceUrl: "https://www.hotspawn.com/league-of-legends/news/worlds-2024-blg-sweeps-weibo-to-advance-to-grand-finals",
+    detail:
+      "WBG 曾在 2023 年世界赛阻断 BLG 的决赛路。2024 年半决赛重逢，BLG 用 3:0 完成复仇式晋级，第一次进入全球总决赛决赛。",
+    moments: ["同赛区内战让双方非常熟悉，BLG 依然用更高执行力打出压制。", "3:0 的比分让这场半决赛更像年度统治力的集中展示。", "晋级决赛意味着 BLG 队史首次站到召唤师杯一步之遥的位置。"],
+    gallery: [
+      {
+        src: "https://www.hotspawn.com/app/uploads/2024/10/BLG-Advance-to-Finals.jpg",
+        alt: "BLG 晋级 Worlds 2024 决赛",
+        caption: "BLG 晋级全球总决赛决赛",
+        source: "Hotspawn",
+        url: "https://www.hotspawn.com/league-of-legends/news/worlds-2024-blg-sweeps-weibo-to-advance-to-grand-finals",
+      },
+      {
+        src: "https://www.hotspawn.com/app/uploads/2024/10/knight.jpg",
+        alt: "BLG 中单 knight 在 Worlds 2024 赛场",
+        caption: "knight 在半决赛周期中的舞台图",
+        source: "Hotspawn",
+        url: "https://www.hotspawn.com/league-of-legends/news/worlds-2024-blg-sweeps-weibo-to-advance-to-grand-finals",
+      },
+      {
+        src: "https://images.contentstack.io/v3/assets/blt441ff1a42cc2997f/blt8fa002d8700f6a45/671e0bf5a647d35216cc378b/blg-v-wbg-semifinals-2024-wbg-loser.jpg?width=1200&height=630&disable=upscale&auto=webp",
+        alt: "BLG 对 WBG 半决赛后 WBG 选手画面",
+        caption: "半决赛结束后的舞台画面",
+        source: "ONE Esports",
+        url: "https://www.oneesports.vn/lmht/cktg-2024-blg-gianh-ve-choi-chung-ket-tong/",
+      },
+    ],
   },
   {
+    slug: "2024-worlds-final-t1",
     date: "2024-11-02",
     tournament: "Worlds",
     stage: "2024 全球总决赛决赛",
@@ -142,10 +318,37 @@ const battles = [
     imageCaption: "2024 Worlds 决赛 O2 Arena 现场，BLG 与 T1 打满五局。",
     sourceLabel: "图片来源：Wikimedia Commons",
     sourceUrl: "https://en.wikipedia.org/wiki/2024_League_of_Legends_World_Championship_final",
+    detail:
+      "这是 BLG 队史距离召唤师杯最近的一夜。系列赛五局拉满，BLG 一度把 T1 推到悬崖边，但最终仍以 2:3 与冠军失之交臂。",
+    moments: ["BLG 在决赛中证明自己不是陪跑者，而是真正能和 T1 打到最后一局的争冠队。", "O2 Arena 的现场规模与全球关注度，让这场比赛成为队史最高舞台。", "失利留下遗憾，也让这段 2024 年 BLG 叙事有了继续燃烧的理由。"],
+    gallery: [
+      {
+        src: "https://upload.wikimedia.org/wikipedia/commons/8/8d/T1_vs_BLG_2024_Worlds_Finals.jpg",
+        alt: "T1 对阵 BLG 的 2024 全球总决赛决赛现场",
+        caption: "O2 Arena 决赛现场",
+        source: "Wikimedia Commons",
+        url: "https://en.wikipedia.org/wiki/2024_League_of_Legends_World_Championship_final",
+      },
+      {
+        src: "https://i.guim.co.uk/img/media/5a51274cfeb4019900f614d9366465f35f0a33a1/0_0_8192_5464/master/8192.jpg?width=1900&dpr=1&s=none&crop=none",
+        alt: "2024 全球总决赛决赛现场观众与舞台",
+        caption: "伦敦 O2 的决赛现场氛围",
+        source: "The Guardian",
+        url: "https://www.theguardian.com/games/2024/nov/06/at-the-league-of-legends-finals-i-saw-unmatched-gaming-talent-and-joy-on-20000-faces",
+      },
+      {
+        src: "https://i.guim.co.uk/img/media/aadca12a4f2548401915f7e43ce70d85b4455659/0_0_6192_4128/master/6192.jpg?width=1900&dpr=1&s=none&crop=none",
+        alt: "2024 全球总决赛决赛舞台与观众",
+        caption: "总决赛现场的观众与舞台",
+        source: "The Guardian",
+        url: "https://www.theguardian.com/games/2024/nov/06/at-the-league-of-legends-finals-i-saw-unmatched-gaming-talent-and-joy-on-20000-faces",
+      },
+    ],
   },
 ];
 
 const grid = document.querySelector("#battle-grid");
+const detail = document.querySelector("#battle-detail");
 const timeline = document.querySelector("#timeline-list");
 const buttons = document.querySelectorAll(".filter-button");
 const count = document.querySelector("#battle-count");
@@ -160,6 +363,18 @@ function formatDate(date) {
   }).format(new Date(`${date}T00:00:00`));
 }
 
+function imageMarkup(image) {
+  return `
+    <figure class="evidence">
+      <img src="${image.src}" alt="${image.alt}" loading="lazy" referrerpolicy="no-referrer" />
+      <figcaption>
+        <span>${image.caption}</span>
+        <a href="${image.url}" target="_blank" rel="noreferrer">来源：${image.source}</a>
+      </figcaption>
+    </figure>
+  `;
+}
+
 function renderBattles(filter = "all") {
   const visibleBattles =
     filter === "all" ? battles : battles.filter((battle) => battle.tournament === filter);
@@ -168,13 +383,13 @@ function renderBattles(filter = "all") {
     .map(
       (battle) => `
         <article class="battle-card">
-          <figure class="evidence">
-            <img src="${battle.image}" alt="${battle.imageAlt}" loading="lazy" referrerpolicy="no-referrer" />
-            <figcaption>
-              <span>${battle.imageCaption}</span>
-              <a href="${battle.sourceUrl}" target="_blank" rel="noreferrer">${battle.sourceLabel}</a>
-            </figcaption>
-          </figure>
+          ${imageMarkup({
+            src: battle.image,
+            alt: battle.imageAlt,
+            caption: battle.imageCaption,
+            source: battle.sourceLabel.replace("图片来源：", ""),
+            url: battle.sourceUrl,
+          })}
           <div class="card-topline">
             <span>${battle.tournament}</span>
             <span>${formatDate(battle.date)}</span>
@@ -190,10 +405,56 @@ function renderBattles(filter = "all") {
             ${battle.tags.map((tag) => `<li>${tag}</li>`).join("")}
           </ul>
           <p class="note">${battle.note}</p>
+          <a class="detail-link" href="#battle/${battle.slug}" aria-label="查看 ${battle.title} 的详细情况">查看详情</a>
         </article>
       `
     )
     .join("");
+}
+
+function renderDetail(battle) {
+  if (!battle) {
+    detail.hidden = true;
+    detail.innerHTML = "";
+    return;
+  }
+
+  detail.hidden = false;
+  detail.innerHTML = `
+    <div class="detail-shell">
+      <a class="back-link" href="#battles">返回战役列表</a>
+      <div class="detail-hero">
+        <div>
+          <p class="eyebrow">${battle.tournament} / ${formatDate(battle.date)}</p>
+          <h2>${battle.title}</h2>
+          <p class="detail-score">${battle.stage} · ${battle.score} · 对手 ${battle.opponent}</p>
+          <p>${battle.detail}</p>
+        </div>
+        ${imageMarkup({
+          src: battle.image,
+          alt: battle.imageAlt,
+          caption: battle.imageCaption,
+          source: battle.sourceLabel.replace("图片来源：", ""),
+          url: battle.sourceUrl,
+        })}
+      </div>
+      <div class="detail-body">
+        <section>
+          <h3>关键转折</h3>
+          <ol class="moment-list">
+            ${battle.moments.map((moment) => `<li>${moment}</li>`).join("")}
+          </ol>
+        </section>
+        <section>
+          <h3>更多相关图片</h3>
+          <div class="gallery">
+            ${battle.gallery.map((image) => imageMarkup(image)).join("")}
+          </div>
+        </section>
+      </div>
+    </div>
+  `;
+  detail.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 function renderTimeline() {
@@ -212,6 +473,11 @@ function renderTimeline() {
     .join("");
 }
 
+function syncRoute() {
+  const match = window.location.hash.match(/^#battle\/(.+)$/);
+  renderDetail(match ? battles.find((battle) => battle.slug === match[1]) : null);
+}
+
 buttons.forEach((button) => {
   button.addEventListener("click", () => {
     buttons.forEach((item) => item.classList.remove("is-active"));
@@ -222,3 +488,5 @@ buttons.forEach((button) => {
 
 renderBattles();
 renderTimeline();
+syncRoute();
+window.addEventListener("hashchange", syncRoute);

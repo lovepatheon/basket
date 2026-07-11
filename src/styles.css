@@ -307,7 +307,14 @@ main {
   width: 100%;
   aspect-ratio: 16 / 9;
   object-fit: cover;
+  object-position: center top;
   background: var(--navy);
+  filter: brightness(1.08) contrast(1.04);
+}
+
+.evidence img.is-fallback {
+  object-position: center;
+  filter: none;
 }
 
 .evidence figcaption {

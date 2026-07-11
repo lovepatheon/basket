@@ -345,6 +345,134 @@ const battles = [
       },
     ],
   },
+  {
+    slug: "2025-lpl-final-tes",
+    date: "2025-09-21",
+    tournament: "LPL",
+    stage: "2025 LPL 赛季总决赛",
+    opponent: "Top Esports",
+    score: "BLG 3:2 TES",
+    result: "胜",
+    title: "五局再胜 TES，登顶 2025 LPL",
+    summary:
+      "BLG 与 TES 在赛季总决赛打满五局，最终 3:2 夺冠，knight 获得 FMVP，也让 BLG 再次以 LPL 一号种子姿态出征全球总决赛。",
+    tags: ["赛季冠军", "五局大战", "一号种子"],
+    note: "这场是 BLG 在 2025 年国内赛季的收官代表作。",
+    image: "https://tu.duoduocdn.com/uploads/day_250921/68d01c0e5c687.jpg",
+    imageAlt: "2025 LPL 赛季总决赛 BLG 夺冠现场",
+    imageCaption: "2025 LPL 赛季总决赛，BLG 3:2 击败 TES 夺冠。",
+    sourceLabel: "图片来源：直播吧",
+    sourceUrl: "https://news.zhibo8.com/game/2025-09-21/68d01c200aa0enative.htm",
+    detail:
+      "这场决赛延续了 BLG 与 TES 近几个赛季的强强对抗。系列赛打满五局，BLG 在最后阶段顶住压力完成收官，拿下 2025 LPL 赛季冠军。",
+    moments: ["BLG 与 TES 再次把国内顶级 BO5 拉到决胜局，胜负只差最后一波执行。", "knight 作为核心节奏点拿到 FMVP，让这场胜利也带有强烈的个人叙事。", "夺冠后 BLG 以 LPL 一号种子身份进入 2025 全球总决赛。"],
+    gallery: [
+      {
+        src: "https://tu.duoduocdn.com/uploads/day_250921/68d01c0e5c687.jpg",
+        alt: "BLG 2025 LPL 赛季总决赛夺冠现场",
+        caption: "BLG 夺得 2025 LPL 赛季总冠军",
+        source: "直播吧",
+        url: "https://news.zhibo8.com/game/2025-09-21/68d01c200aa0enative.htm",
+      },
+      {
+        src: "https://tu.duoduocdn.com/uploads/day_250921/68d01c0c00c17.jpg",
+        alt: "2025 LPL 总决赛 BLG 与 TES 赛后舞台",
+        caption: "赛后舞台与夺冠时刻",
+        source: "直播吧",
+        url: "https://news.zhibo8.com/game/2025-09-21/68d01c200aa0enative.htm",
+      },
+      {
+        src: "https://tu.duoduocdn.com/uploads/day_250921/68d01c0e72276.jpg",
+        alt: "2025 LPL 总决赛 FMVP knight 相关画面",
+        caption: "knight 获得总决赛 FMVP",
+        source: "直播吧",
+        url: "https://news.zhibo8.com/game/2025-09-21/68d01c200aa0enative.htm",
+      },
+    ],
+  },
+  {
+    slug: "2026-lpl-split1-jdg",
+    date: "2026-03-01",
+    tournament: "LPL",
+    stage: "2026 LPL 第一赛段决赛",
+    opponent: "JD Gaming",
+    score: "BLG 3:1 JDG",
+    result: "胜",
+    title: "第一赛段封王，拿到先锋赛门票",
+    summary:
+      "BLG 在 2026 LPL 第一赛段决赛 3:1 击败 JDG，取得赛段冠军，并获得代表 LPL 出战 2026 First Stand 的资格。",
+    tags: ["赛段冠军", "JDG", "First Stand 门票"],
+    note: "这是 BLG 2026 年国际赛旅程的起点。",
+    image: "https://www.gamereactor.cn/media/26/bilibiligamingwins_4762653b.jpg",
+    imageAlt: "BLG 夺得 2026 LPL 第一赛段冠军相关图片",
+    imageCaption: "2026 LPL 第一赛段，BLG 击败 JDG 夺冠并晋级 First Stand。",
+    sourceLabel: "图片来源：Gamereactor",
+    sourceUrl: "https://www.gamereactor.cn/bilibili-gaming-wins-lpl-split-1-final-and-secures-first-stand-2026-qualification-1642823/",
+    detail:
+      "2026 赛季的 LPL 采用分赛段结构后，第一赛段冠军直接关系到 First Stand 资格。BLG 在决赛击败 JDG，既拿下国内赛段冠军，也打开了新一年国际赛的入口。",
+    moments: ["JDG 是 BLG 在 LPL 长期竞争线上的熟面孔，这场决赛延续了两队之间的高压对抗。", "3:1 的比分说明 BLG 在新赛制第一阶段适应得更快。", "这张 First Stand 门票最终通向了 BLG 的又一个国际赛事冠军。"],
+    gallery: [
+      {
+        src: "https://www.gamereactor.cn/media/26/bilibiligamingwins_4762653b.jpg",
+        alt: "BLG 2026 LPL 第一赛段冠军报道配图",
+        caption: "BLG 赢下 LPL 第一赛段决赛",
+        source: "Gamereactor",
+        url: "https://www.gamereactor.cn/bilibili-gaming-wins-lpl-split-1-final-and-secures-first-stand-2026-qualification-1642823/",
+      },
+      {
+        src: "https://pbs.twimg.com/media/GkCwL34aAAEO2Eb.jpg",
+        alt: "BLG 2026 LPL 第一赛段相关社媒图片",
+        caption: "BLG 第一赛段夺冠相关社媒图",
+        source: "X / LPL",
+        url: "https://x.com/lplenglish",
+      },
+    ],
+  },
+  {
+    slug: "2026-first-stand-g2",
+    date: "2026-03-22",
+    tournament: "First Stand",
+    stage: "2026 First Stand 决赛",
+    opponent: "G2 Esports",
+    score: "BLG 3:1 G2",
+    result: "胜",
+    title: "S16 先锋赛夺冠，BLG 新年国际赛封顶",
+    summary:
+      "BLG 在巴西圣保罗举行的 2026 First Stand 决赛 3:1 击败 G2，夺得该项国际赛事冠军，Bin 获得 FMVP。",
+    tags: ["S16 先锋赛", "国际冠军", "Bin FMVP"],
+    note: "这场补上了 2026 年 BLG 国际赛事开门红的关键章节。",
+    image: "https://fistbump-news.jp/files/2026/03/13987-768x432.jpg",
+    imageAlt: "BLG 夺得 2026 First Stand 冠军的现场图片",
+    imageCaption: "2026 First Stand 决赛，BLG 3:1 击败 G2 夺冠。",
+    sourceLabel: "图片来源：FISTBUMP",
+    sourceUrl: "https://fistbump-news.jp/article/2026/03/23/2255.html",
+    detail:
+      "First Stand 是 2026 赛季早期的跨赛区国际赛事。BLG 以 LPL 第一赛段冠军身份参赛，并在决赛击败欧洲代表 G2，把国内赛段冠军转化成国际冠军。",
+    moments: ["BLG 先通过 LPL 第一赛段拿到参赛资格，再在圣保罗完成国际赛夺冠闭环。", "决赛 3:1 击败 G2，说明 BLG 不只是国内开局强势，也能快速适应跨赛区版本。", "Bin 获得 FMVP，让这场胜利同时成为上路核心叙事的一部分。"],
+    gallery: [
+      {
+        src: "https://fistbump-news.jp/files/2026/03/13987-768x432.jpg",
+        alt: "BLG 2026 First Stand 夺冠现场",
+        caption: "BLG 在 First Stand 决赛后夺冠",
+        source: "FISTBUMP",
+        url: "https://fistbump-news.jp/article/2026/03/23/2255.html",
+      },
+      {
+        src: "https://fistbump-news.jp/files/2026/03/13986-768x432.jpg",
+        alt: "Bin 获得 2026 First Stand FMVP",
+        caption: "Bin 获得 First Stand FMVP",
+        source: "FISTBUMP",
+        url: "https://fistbump-news.jp/article/2026/03/23/2255.html",
+      },
+      {
+        src: "https://fistbump-news.jp/files/2026/03/13984-768x432.jpg",
+        alt: "2026 First Stand 决赛 BLG 对阵 G2 的比赛画面",
+        caption: "BLG 对阵 G2 的决赛现场画面",
+        source: "FISTBUMP",
+        url: "https://fistbump-news.jp/article/2026/03/23/2255.html",
+      },
+    ],
+  },
 ];
 
 const grid = document.querySelector("#battle-grid");
@@ -352,6 +480,20 @@ const detail = document.querySelector("#battle-detail");
 const timeline = document.querySelector("#timeline-list");
 const buttons = document.querySelectorAll(".filter-button");
 const count = document.querySelector("#battle-count");
+
+const fallbackImages = {
+  "2023-worlds-gen-g": "assets/battles/2023-worlds-gen-g.svg",
+  "2024-lpl-spring-tes": "assets/battles/2024-lpl-spring-tes.svg",
+  "2024-msi-t1-upper": "assets/battles/2024-msi-t1-31.svg",
+  "2024-msi-t1-lower": "assets/battles/2024-msi-t1-32.svg",
+  "2024-lpl-summer-wbg": "assets/battles/2024-lpl-summer-wbg.svg",
+  "2024-worlds-hle": "assets/battles/2024-worlds-hle.svg",
+  "2024-worlds-wbg": "assets/battles/2024-worlds-wbg.svg",
+  "2024-worlds-final-t1": "assets/battles/2024-worlds-final-t1.svg",
+  "2025-lpl-final-tes": "assets/battles/2025-lpl-final-tes.svg",
+  "2026-lpl-split1-jdg": "assets/battles/2026-lpl-split1-jdg.svg",
+  "2026-first-stand-g2": "assets/battles/2026-first-stand-g2.svg",
+};
 
 count.textContent = battles.length.toString();
 
@@ -364,15 +506,32 @@ function formatDate(date) {
 }
 
 function imageMarkup(image) {
+  const fallback = image.fallback ? ` data-fallback="${image.fallback}"` : "";
+
   return `
     <figure class="evidence">
-      <img src="${image.src}" alt="${image.alt}" loading="lazy" referrerpolicy="no-referrer" />
+      <img src="${image.src}" alt="${image.alt}" loading="lazy" referrerpolicy="no-referrer"${fallback} />
       <figcaption>
         <span>${image.caption}</span>
         <a href="${image.url}" target="_blank" rel="noreferrer">来源：${image.source}</a>
       </figcaption>
     </figure>
   `;
+}
+
+function bindImageFallbacks(scope = document) {
+  scope.querySelectorAll("img[data-fallback]").forEach((image) => {
+    image.addEventListener(
+      "error",
+      () => {
+        if (image.dataset.failedFallback === "true") return;
+        image.dataset.failedFallback = "true";
+        image.src = image.dataset.fallback;
+        image.classList.add("is-fallback");
+      },
+      { once: true }
+    );
+  });
 }
 
 function renderBattles(filter = "all") {
@@ -389,6 +548,7 @@ function renderBattles(filter = "all") {
             caption: battle.imageCaption,
             source: battle.sourceLabel.replace("图片来源：", ""),
             url: battle.sourceUrl,
+            fallback: fallbackImages[battle.slug],
           })}
           <div class="card-topline">
             <span>${battle.tournament}</span>
@@ -410,6 +570,7 @@ function renderBattles(filter = "all") {
       `
     )
     .join("");
+  bindImageFallbacks(grid);
 }
 
 function renderDetail(battle) {
@@ -436,6 +597,7 @@ function renderDetail(battle) {
           caption: battle.imageCaption,
           source: battle.sourceLabel.replace("图片来源：", ""),
           url: battle.sourceUrl,
+          fallback: fallbackImages[battle.slug],
         })}
       </div>
       <div class="detail-body">
@@ -448,12 +610,15 @@ function renderDetail(battle) {
         <section>
           <h3>更多相关图片</h3>
           <div class="gallery">
-            ${battle.gallery.map((image) => imageMarkup(image)).join("")}
+            ${battle.gallery
+              .map((image) => imageMarkup({ ...image, fallback: fallbackImages[battle.slug] }))
+              .join("")}
           </div>
         </section>
       </div>
     </div>
   `;
+  bindImageFallbacks(detail);
   detail.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 

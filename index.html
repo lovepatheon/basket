@@ -110,6 +110,82 @@
       <a href="#top">返回顶部</a>
     </footer>
 
+    <section class="assistant-shell" id="hoshi-assistant" aria-label="BLG 站内智能助手">
+      <button
+        class="assistant-launcher"
+        id="assistant-launcher"
+        type="button"
+        aria-expanded="false"
+        aria-controls="assistant-panel"
+        aria-label="打开星驰助手"
+      >
+        <span class="assistant-character assistant-character-launcher" aria-hidden="true">
+          <img class="expression-frame expression-idle" src="assets/assistant/hoshi-open.png" alt="" />
+          <img class="expression-frame expression-happy" src="assets/assistant/hoshi-blink.png" alt="" />
+          <img class="expression-frame expression-surprised" src="assets/assistant/hoshi-surprised.png" alt="" />
+          <img class="expression-frame expression-thinking" src="assets/assistant/hoshi-thinking.png" alt="" />
+          <img class="expression-frame expression-victory" src="assets/assistant/hoshi-victory.png" alt="" />
+        </span>
+        <span class="assistant-callout">
+          <strong>星驰</strong>
+          <span>点击全身立绘与我对话</span>
+        </span>
+      </button>
+
+      <div class="assistant-panel" id="assistant-panel" hidden>
+        <div class="assistant-stage">
+          <div class="assistant-stage-topline">
+            <span>BLG HOSHI</span>
+            <strong id="assistant-mood-label">蓄势待发</strong>
+          </div>
+          <span class="assistant-character assistant-character-stage" aria-hidden="true">
+            <img class="expression-frame expression-idle" src="assets/assistant/hoshi-open.png" alt="" />
+            <img class="expression-frame expression-happy" src="assets/assistant/hoshi-blink.png" alt="" />
+            <img class="expression-frame expression-surprised" src="assets/assistant/hoshi-surprised.png" alt="" />
+            <img class="expression-frame expression-thinking" src="assets/assistant/hoshi-thinking.png" alt="" />
+            <img class="expression-frame expression-victory" src="assets/assistant/hoshi-victory.png" alt="" />
+          </span>
+          <div class="assistant-expression-picker" id="assistant-expression-picker" aria-label="切换星驰表情">
+            <button type="button" data-expression="idle" aria-pressed="true" title="自然">自然</button>
+            <button type="button" data-expression="happy" aria-pressed="false" title="开心">开心</button>
+            <button type="button" data-expression="surprised" aria-pressed="false" title="惊讶">惊讶</button>
+            <button type="button" data-expression="thinking" aria-pressed="false" title="思考">思考</button>
+            <button type="button" data-expression="victory" aria-pressed="false" title="胜利">胜利</button>
+          </div>
+        </div>
+        <div class="assistant-chat">
+          <header class="assistant-header">
+            <div class="assistant-identity">
+              <strong>星驰</strong>
+              <span><i aria-hidden="true"></i> BLG 站内智能助手</span>
+            </div>
+            <button class="assistant-icon-button" id="assistant-sound" type="button" aria-label="关闭语音播报" aria-pressed="true" title="语音播报">音</button>
+            <button class="assistant-icon-button" id="assistant-close" type="button" aria-label="关闭助手" title="关闭">×</button>
+          </header>
+
+          <div class="assistant-messages" id="assistant-messages" role="log" aria-live="polite" aria-relevant="additions">
+            <div class="assistant-message is-assistant">
+              <span>你好，我是星驰。可以问我本站收录的 BLG 战役、比分、日期、对手和关键转折。</span>
+            </div>
+          </div>
+
+          <div class="assistant-suggestions" id="assistant-suggestions" aria-label="推荐问题">
+            <button type="button">BLG 战胜 T1 的比赛</button>
+            <button type="button">2023 MSI 发生了什么</button>
+            <button type="button">2026 先锋赛夺冠</button>
+          </div>
+
+          <form class="assistant-composer" id="assistant-form">
+            <label class="visually-hidden" for="assistant-input">向星驰提问</label>
+            <input id="assistant-input" name="question" type="text" maxlength="120" autocomplete="off" placeholder="只回答本站 BLG 战役内容" />
+            <button class="assistant-icon-button assistant-mic" id="assistant-mic" type="button" aria-label="使用语音提问" title="语音提问">麦</button>
+            <button class="assistant-send" type="submit">发送</button>
+          </form>
+          <p class="assistant-scope">回答范围：当前页面收录内容</p>
+        </div>
+      </div>
+    </section>
+
     <script src="src/app.js"></script>
   </body>
 </html>

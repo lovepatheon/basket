@@ -874,3 +874,267 @@ renderBattles();
 renderTimeline();
 syncRoute();
 window.addEventListener("hashchange", syncRoute);
+
+const assistant = document.querySelector("#hoshi-assistant");
+const assistantLauncher = document.querySelector("#assistant-launcher");
+const assistantPanel = document.querySelector("#assistant-panel");
+const assistantClose = document.querySelector("#assistant-close");
+const assistantSound = document.querySelector("#assistant-sound");
+const assistantMessages = document.querySelector("#assistant-messages");
+const assistantSuggestions = document.querySelector("#assistant-suggestions");
+const assistantForm = document.querySelector("#assistant-form");
+const assistantInput = document.querySelector("#assistant-input");
+const assistantMic = document.querySelector("#assistant-mic");
+const assistantMoodLabel = document.querySelector("#assistant-mood-label");
+const assistantExpressionPicker = document.querySelector("#assistant-expression-picker");
+
+let assistantSoundEnabled = true;
+let assistantReplyTimer = null;
+
+const assistantAliases = {
+  t1: ["t1", "faker"],
+  geng: ["gen.g", "geng", "gen g", "三星"],
+  hle: ["hle", "韩华", "hanwha"],
+  wbg: ["wbg", "微博"],
+  tes: ["tes", "滔搏", "top esports"],
+  jdg: ["jdg", "京东"],
+  g2: ["g2"],
+};
+
+function escapeAssistantHtml(value) {
+  return value.replace(/[&<>'"]/g, (character) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    "'": "&#39;",
+    '"': "&quot;",
+  })[character]);
+}
+
+const assistantMoodLabels = {
+  idle: "蓄势待发",
+  happy: "开心应援",
+  surprised: "发现亮点",
+  thinking: "认真检索",
+  sorry: "有点为难",
+  listening: "正在聆听",
+  victory: "胜利时刻",
+};
+
+function setAssistantMood(mood, duration = 2400) {
+  assistant.dataset.mood = mood;
+  assistantMoodLabel.textContent = assistantMoodLabels[mood] || assistantMoodLabels.idle;
+  assistantExpressionPicker.querySelectorAll("button").forEach((button) => {
+    button.setAttribute("aria-pressed", (button.dataset.expression === mood).toString());
+  });
+  window.clearTimeout(assistantReplyTimer);
+  if (duration > 0) {
+    assistantReplyTimer = window.setTimeout(() => setAssistantMood("idle", 0), duration);
+  }
+}
+
+function openAssistant() {
+  assistantPanel.hidden = false;
+  assistantLauncher.setAttribute("aria-expanded", "true");
+  assistantLauncher.setAttribute("aria-label", "星驰助手已打开");
+  assistant.classList.add("is-open");
+  setAssistantMood("victory", 1800);
+  window.setTimeout(() => assistantInput.focus(), 120);
+}
+
+function closeAssistant() {
+  assistantPanel.hidden = true;
+  assistantLauncher.setAttribute("aria-expanded", "false");
+  assistantLauncher.setAttribute("aria-label", "打开星驰助手");
+  assistant.classList.remove("is-open");
+  window.speechSynthesis?.cancel();
+  assistantLauncher.focus();
+}
+
+function speakAssistant(text) {
+  if (!assistantSoundEnabled || !("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  const utterance = new SpeechSynthesisUtterance(text.replace(/\s+/g, " "));
+  utterance.lang = "zh-CN";
+  utterance.rate = 1.05;
+  utterance.pitch = 1.12;
+  utterance.onstart = () => assistant.classList.add("is-speaking");
+  utterance.onend = () => assistant.classList.remove("is-speaking");
+  utterance.onerror = () => assistant.classList.remove("is-speaking");
+  window.speechSynthesis.speak(utterance);
+}
+
+function addAssistantMessage(text, role) {
+  const message = document.createElement("div");
+  message.className = `assistant-message is-${role}`;
+  message.innerHTML = `<span>${escapeAssistantHtml(text)}</span>`;
+  assistantMessages.append(message);
+  assistantMessages.scrollTop = assistantMessages.scrollHeight;
+}
+
+function normalizeAssistantQuery(query) {
+  return query.toLowerCase().replace(/[，。！？、,.!?\s]+/g, " ").trim();
+}
+
+function findAssistantBattles(query) {
+  const normalized = normalizeAssistantQuery(query);
+  const years = [...normalized.matchAll(/20(23|24|25|26)/g)].map((match) => `20${match[1]}`);
+  const tournaments = [
+    ["first stand", ["first stand", "先锋赛", "s16"]],
+    ["worlds", ["worlds", "全球总决赛", "世界赛", "s赛"]],
+    ["msi", ["msi", "季中赛"]],
+    ["lpl", ["lpl", "联赛", "春决", "夏决"]],
+  ].filter(([, aliases]) => aliases.some((alias) => normalized.includes(alias)));
+  const opponents = Object.entries(assistantAliases)
+    .filter(([, aliases]) => aliases.some((alias) => normalized.includes(alias)))
+    .map(([key]) => key);
+
+  return battles.filter((battle) => {
+    const haystack = `${battle.opponent} ${battle.title} ${battle.stage} ${battle.tags.join(" ")}`.toLowerCase();
+    const matchesYear = years.length === 0 || years.some((year) => battle.date.startsWith(year));
+    const matchesTournament = tournaments.length === 0 || tournaments.some(([name]) => {
+      if (name === "first stand") return battle.tournament.toLowerCase() === "first stand";
+      return battle.tournament.toLowerCase() === name;
+    });
+    const matchesOpponent = opponents.length === 0 || opponents.some((opponent) =>
+      assistantAliases[opponent].some((alias) => haystack.includes(alias))
+    );
+    const asksForWin = /(战胜|击败|赢下|取胜|胜利)/.test(normalized);
+    const asksForLoss = /(输给|不敌|失利|落败)/.test(normalized);
+    const matchesResult = (!asksForWin || battle.result === "胜") && (!asksForLoss || battle.result === "负");
+    return matchesYear && matchesTournament && matchesOpponent && matchesResult;
+  });
+}
+
+function createAssistantAnswer(query) {
+  const normalized = normalizeAssistantQuery(query);
+  if (!normalized) return "先输入一个关于 BLG 经典战役的问题吧。";
+
+  if (/^(你好|嗨|hello|hi|在吗)/i.test(normalized)) {
+    return "你好，我是星驰。本站的 BLG 战役、比分、日期、对手和关键转折，都可以问我。";
+  }
+  if (/(你是谁|叫什么|能做什么)/.test(normalized)) {
+    return "我是星驰，BLG 经典战役回顾站的站内助手。我只根据当前页面收录的赛事资料回答。";
+  }
+  if (/(多少|几场|数量).*(战役|比赛)|(战役|比赛).*(多少|几场|数量)/.test(normalized)) {
+    return `本站目前收录 ${battles.length} 场 BLG 经典 BO5，时间跨度为 2023 至 2026 年。`;
+  }
+
+  const hasBattleSignal = /(blg|比赛|战役|比分|对手|战胜|击败|输给|夺冠|决赛|四强|转折|msi|lpl|worlds|世界赛|全球总决赛|先锋赛|s16|t1|geng|gen\.g|hle|wbg|tes|jdg|g2|韩华|微博|滔搏|京东|faker|2023|2024|2025|2026)/i.test(normalized);
+  if (!hasBattleSignal) {
+    return "这个问题超出本站范围。我只能回答当前页面里的 BLG 经典战役内容，例如比分、日期、对手和关键转折。";
+  }
+
+  let matches = findAssistantBattles(normalized);
+  if (/(夺冠|冠军).*(哪些|哪几|所有)/.test(normalized)) {
+    matches = battles.filter((battle) => /冠军|夺冠|银龙杯/.test(`${battle.title}${battle.summary}${battle.tags.join("")}`));
+  }
+
+  if (matches.length === 0) {
+    return "我没有在本站收录内容中找到对应战役。可以换成赛事年份、对手或赛事名称来问，例如“2024 MSI 对 T1”。";
+  }
+
+  if (matches.length === 1) {
+    const battle = matches[0];
+    if (/(关键|转折|精彩|表现|怎么赢|过程)/.test(normalized)) {
+      return `${battle.date}，${battle.stage}，${battle.score}。关键点：${battle.moments.join("；")}`;
+    }
+    return `${battle.date}，${battle.stage}，${battle.score}。${battle.summary}`;
+  }
+
+  const visibleMatches = matches.slice(0, 5);
+  const result = visibleMatches
+    .map((battle) => `${battle.date} ${battle.stage}：${battle.score}`)
+    .join("；");
+  const suffix = matches.length > visibleMatches.length ? `。另外还有 ${matches.length - visibleMatches.length} 场相关记录` : "";
+  return `本站找到 ${matches.length} 场相关战役：${result}${suffix}。你可以继续指定其中一场了解关键转折。`;
+}
+
+function submitAssistantQuestion(question) {
+  const trimmed = question.trim();
+  if (!trimmed) return;
+  addAssistantMessage(trimmed, "user");
+  assistantInput.value = "";
+  assistantSuggestions.hidden = true;
+  setAssistantMood("thinking");
+
+  window.setTimeout(() => {
+    const answer = createAssistantAnswer(trimmed);
+    addAssistantMessage(answer, "assistant");
+    let replyMood = "happy";
+    if (answer.includes("超出") || answer.includes("没有")) replyMood = "sorry";
+    else if (answer.includes("找到") && answer.includes("场相关战役")) replyMood = "surprised";
+    else if (/3:0|夺冠|冠军|战胜|击败|晋级|决赛/.test(answer)) replyMood = "victory";
+    setAssistantMood(replyMood, 3200);
+    speakAssistant(answer);
+  }, 520);
+}
+
+assistantLauncher.addEventListener("click", () => {
+  if (!assistantPanel.hidden) {
+    setAssistantMood("happy");
+    assistantInput.focus();
+    return;
+  }
+  openAssistant();
+});
+
+assistantClose.addEventListener("click", closeAssistant);
+
+assistantSound.addEventListener("click", () => {
+  assistantSoundEnabled = !assistantSoundEnabled;
+  assistantSound.setAttribute("aria-pressed", assistantSoundEnabled.toString());
+  assistantSound.setAttribute("aria-label", assistantSoundEnabled ? "关闭语音播报" : "开启语音播报");
+  assistantSound.classList.toggle("is-muted", !assistantSoundEnabled);
+  if (!assistantSoundEnabled) window.speechSynthesis?.cancel();
+  else speakAssistant("语音播报已开启。");
+});
+
+assistantForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  submitAssistantQuestion(assistantInput.value);
+});
+
+assistantSuggestions.addEventListener("click", (event) => {
+  if (event.target.matches("button")) submitAssistantQuestion(event.target.textContent);
+});
+
+assistantExpressionPicker.addEventListener("click", (event) => {
+  if (!event.target.matches("button[data-expression]")) return;
+  setAssistantMood(event.target.dataset.expression, 3600);
+});
+
+const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+if (SpeechRecognition) {
+  const recognition = new SpeechRecognition();
+  recognition.lang = "zh-CN";
+  recognition.interimResults = false;
+  recognition.onstart = () => {
+    assistantMic.classList.add("is-listening");
+    assistantMic.setAttribute("aria-label", "正在聆听");
+    setAssistantMood("listening");
+  };
+  recognition.onresult = (event) => {
+    assistantInput.value = event.results[0][0].transcript;
+    submitAssistantQuestion(assistantInput.value);
+  };
+  recognition.onend = () => {
+    assistantMic.classList.remove("is-listening");
+    assistantMic.setAttribute("aria-label", "使用语音提问");
+  };
+  recognition.onerror = () => {
+    addAssistantMessage("没有听清，请再试一次或直接输入文字。", "assistant");
+    setAssistantMood("sorry");
+  };
+  assistantMic.addEventListener("click", () => recognition.start());
+} else {
+  assistantMic.hidden = true;
+}
+
+window.setInterval(() => {
+  if (assistant.dataset.mood !== "idle" || assistant.classList.contains("is-speaking")) return;
+  assistant.classList.add("is-auto-blinking");
+  window.setTimeout(() => assistant.classList.remove("is-auto-blinking"), 180);
+}, 4600);
+
+setAssistantMood("idle", 0);

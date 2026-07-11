@@ -13,6 +13,7 @@
 - `src/app.js`：战役数据、筛选、详情视图与页面渲染
 - `assets/hero-arena.png`：原创电竞舞台横幅
 - `assets/battles/`：本地赛果备用图，外链真实图片加载失败时自动兜底显示
+- `assets/user-photos/`：用户补充的真实赛事照片，按战役时间对应插入页面
 
 ## 资料说明
 

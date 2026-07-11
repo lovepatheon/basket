@@ -473,6 +473,96 @@ const battles = [
       },
     ],
   },
+  {
+    slug: "2026-msi-t1",
+    date: "2026-07-04",
+    tournament: "MSI",
+    stage: "2026 MSI 胜者组第一轮",
+    opponent: "T1",
+    score: "BLG 3:2 T1",
+    result: "胜",
+    title: "大田五局鏖战，再次击败 T1",
+    summary:
+      "BLG 在 2026 MSI 胜者组第一轮与 T1 打满五局，最终 3:2 取胜。第五局 Xun 的 Kindred 打出压制力，帮助 BLG 闯过这场焦点 BO5。",
+    tags: ["MSI 2026", "五局大战", "再胜 T1"],
+    note: "这是 BLG 2026 MSI 征程里最具话题度的开局胜利。",
+    image: "https://cdn-media.sforum.vn/storage/app/media/ctv_seo10/msi-2026-blg-vs-t1.jpg",
+    imageAlt: "2026 MSI BLG 对阵 T1 的赛前海报",
+    imageCaption: "2026 MSI 胜者组第一轮，BLG 与 T1 打满五局后 3:2 取胜。",
+    sourceLabel: "图片来源：Sforum",
+    sourceUrl: "https://cellphones.com.vn/sforum/msi-2026-blg-vs-t1",
+    detail:
+      "这场比赛在 2026 年 7 月 4 日于韩国大田进行。T1 通过入围赛进入淘汰赛阶段，BLG 则以 LPL Split 2 冠军身份直接进入正赛。两队又一次把 BO5 拉满，最终 BLG 靠第五局更完整的野区压制和资源控制拿下系列赛。",
+    moments: ["T1 先下一城，但 BLG 很快通过 knight 与 Xun 的中野节奏把比分扳回。", "第三局 BLG 打出接近碾压的控制力，一度掌握系列赛主动权。", "决胜局 Xun 的 Kindred 成为胜负手，BLG 在野区和大龙区连续拿到关键资源，最终 3:2 淘汰 T1。"],
+    gallery: [
+      {
+        src: "https://cdn-media.sforum.vn/storage/app/media/ctv_seo10/msi-2026-blg-vs-t1.jpg",
+        alt: "2026 MSI BLG vs T1 赛前海报",
+        caption: "BLG vs T1 焦点战海报",
+        source: "Sforum",
+        url: "https://cellphones.com.vn/sforum/msi-2026-blg-vs-t1",
+      },
+      {
+        src: "https://rft.gg/_next/image?dpl=b0c61cfbef9cf239ccd7fd3730404f782ef8fe8d&q=75&url=%2Fapi%2Fmedia%2Ffile%2Fgigabin.webp&w=3840",
+        alt: "BLG 上单 Bin 的 2026 MSI 相关报道配图",
+        caption: "赛前 Bin 与 Doran 的上路话题成为焦点",
+        source: "RFT.GG",
+        url: "https://rft.gg/news/main-event-draw-msi-2026",
+      },
+      {
+        src: "https://rft.gg/_next/image?dpl=b0c61cfbef9cf239ccd7fd3730404f782ef8fe8d&q=75&url=%2Fapi%2Fmedia%2Ffile%2FMSI%2520bracket-1920x1080.jpg&w=3840",
+        alt: "2026 MSI 正赛签表图",
+        caption: "MSI 2026 正赛签表中的 BLG vs T1",
+        source: "RFT.GG",
+        url: "https://rft.gg/news/main-event-draw-msi-2026",
+      },
+    ],
+  },
+  {
+    slug: "2026-msi-hle",
+    date: "2026-07-09",
+    tournament: "MSI",
+    stage: "2026 MSI 胜者组决赛",
+    opponent: "Hanwha Life Esports",
+    score: "BLG 3:1 HLE",
+    result: "胜",
+    title: "击穿 HLE，率先挺进 MSI 总决赛",
+    summary:
+      "BLG 在 2026 MSI 胜者组决赛 3:1 击败 HLE，直接拿到总决赛席位。Knight 全系列发挥极稳，Xun 与 ON 的联动也让 HLE 难以展开节奏。",
+    tags: ["MSI 2026", "胜者组决赛", "总决赛席位"],
+    note: "这场把 BLG 从强势开局推向了 2026 MSI 冠军争夺的中心。",
+    image: "https://rft.gg/_next/image?dpl=b0c61cfbef9cf239ccd7fd3730404f782ef8fe8d&q=75&url=%2Fapi%2Fmedia%2Ffile%2FKnight_Delight_Ratings-1920x1080.png&w=3840",
+    imageAlt: "2026 MSI BLG 对阵 HLE 后 RFT 评分报道配图",
+    imageCaption: "2026 MSI 胜者组决赛，BLG 3:1 击败 HLE，Knight 获得极高评价。",
+    sourceLabel: "图片来源：RFT.GG",
+    sourceUrl: "https://rft.gg/news/hle-blg-msi-2026-player-ratings",
+    detail:
+      "2026 年 7 月 9 日，BLG 与 HLE 在胜者组决赛相遇。HLE 是 LCK 一号种子，BLG 则延续了 2026 年前半段国际赛冠军后的状态。BLG 先拿两局建立优势，虽然第三局被 HLE 扳回，但第四局重新掌控节奏，以 3:1 率先进入 MSI 总决赛。",
+    moments: ["第一局 BLG 用极快的节奏打出 25:2 的击杀比，直接定下系列赛基调。", "Knight 在中路对位中几乎没有给 HLE 反扑空间，第四局 Orianna 打出决定性控制与输出。", "Xun 和 ON 的野辅联动持续压缩 HLE 视野，BLG 因此能更从容地接管资源团。"],
+    gallery: [
+      {
+        src: "https://rft.gg/_next/image?dpl=b0c61cfbef9cf239ccd7fd3730404f782ef8fe8d&q=75&url=%2Fapi%2Fmedia%2Ffile%2FKnight_Delight_Ratings-1920x1080.png&w=3840",
+        alt: "Knight 与 Delight 评分报道配图",
+        caption: "RFT 对 BLG 3:1 HLE 的赛后评分图",
+        source: "RFT.GG",
+        url: "https://rft.gg/news/hle-blg-msi-2026-player-ratings",
+      },
+      {
+        src: "https://rft.gg/_next/image?q=75&url=https%3A%2F%2Fuploads.rft.gg%2Fimages%2Fesport%2Fteams%2Fbilibili-gaming-2021.webp&w=384",
+        alt: "Bilibili Gaming 队伍标识图",
+        caption: "BLG 队伍标识与赛事页面图",
+        source: "RFT.GG",
+        url: "https://rft.gg/news/hle-blg-msi-2026-player-ratings",
+      },
+      {
+        src: "https://cdn-media.sforum.vn/storage/app/media/ctv_seo10/msi-2026-blg-vs-t1.jpg",
+        alt: "BLG 在 2026 MSI 期间的相关赛事图",
+        caption: "同届 MSI 中 BLG 的淘汰赛相关图",
+        source: "Sforum",
+        url: "https://cellphones.com.vn/sforum/msi-2026-blg-vs-t1",
+      },
+    ],
+  },
 ];
 
 const grid = document.querySelector("#battle-grid");
@@ -493,6 +583,8 @@ const fallbackImages = {
   "2025-lpl-final-tes": "assets/battles/2025-lpl-final-tes.svg",
   "2026-lpl-split1-jdg": "assets/battles/2026-lpl-split1-jdg.svg",
   "2026-first-stand-g2": "assets/battles/2026-first-stand-g2.svg",
+  "2026-msi-t1": "assets/battles/2026-msi-t1.svg",
+  "2026-msi-hle": "assets/battles/2026-msi-hle.svg",
 };
 
 count.textContent = battles.length.toString();

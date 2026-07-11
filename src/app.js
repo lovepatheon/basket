@@ -1,5 +1,95 @@
 const battles = [
   {
+    slug: "2023-msi-gen-g",
+    date: "2023-05-19",
+    tournament: "MSI",
+    stage: "2023 MSI 败者组第三轮",
+    opponent: "Gen.G",
+    score: "BLG 3:0 GEN",
+    result: "胜",
+    title: "伦敦横扫 Gen.G，打碎 LCK 一号种子",
+    summary:
+      "BLG 在 2023 MSI 败者组第三轮 3:0 横扫 Gen.G，把 LCK 春季赛冠军送出局，也把自己推向败者组决赛。",
+    tags: ["MSI 2023", "横扫 Gen.G", "LCK 一号种子"],
+    note: "这是 BLG 第一次在国际 BO5 中真正打出“黑马变强队”的转折感。",
+    image: "https://media.estnn.com/main/2023/09/Bilibili-Gaming.jpg",
+    imageAlt: "BLG 2023 年阵容照片",
+    imageCaption: "BLG 2023 阵容图；2023 MSI 败者组第三轮，BLG 3:0 横扫 Gen.G。",
+    sourceLabel: "图片来源：ESTNN",
+    sourceUrl: "https://estnn.com/bilibili-gaming-preview-worlds-2023/",
+    detail:
+      "Gen.G 以 LCK 春季赛冠军身份来到伦敦，纸面上是更被看好的一方。BLG 在输给 JDG 后进入败者组，但面对 Gen.G 没有给对手拖入长局的机会，三局连续拿下，把 LCK 一号种子打到第四名。",
+    moments: ["BLG 没有被败者组压力拖慢节奏，第一局就把比赛导向主动进攻。", "对阵 Chovy、Peanut、Peyz 所在的 Gen.G，BLG 在中野联动和下路输出上持续给压。", "3:0 的比分让 BLG 从“LPL 二号种子”变成了 MSI 后段真正的冠军挑战者。"],
+    gallery: [
+      {
+        src: "https://media.estnn.com/main/2023/09/Bilibili-Gaming.jpg",
+        alt: "BLG 2023 阵容图",
+        caption: "2023 年 BLG 阵容图",
+        source: "ESTNN",
+        url: "https://estnn.com/bilibili-gaming-preview-worlds-2023/",
+      },
+      {
+        src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Copper_Box%2C_4_August_2012.jpg/1280px-Copper_Box%2C_4_August_2012.jpg",
+        alt: "伦敦 Copper Box Arena 场馆",
+        caption: "2023 MSI 举办地 Copper Box Arena",
+        source: "Wikimedia Commons",
+        url: "https://en.wikipedia.org/wiki/2023_Mid-Season_Invitational",
+      },
+      {
+        src: "https://img.3dmgame.com/uploads/images/news/20230521/1684625931_625841.jpg",
+        alt: "BLG 2023 MSI 晋级相关图片",
+        caption: "BLG 在 2023 MSI 后段晋级相关图",
+        source: "3DMGAME",
+        url: "https://www.3dmgame.com/news/202305/3869623.html",
+      },
+    ],
+  },
+  {
+    slug: "2023-msi-t1",
+    date: "2023-05-20",
+    tournament: "MSI",
+    stage: "2023 MSI 败者组决赛",
+    opponent: "T1",
+    score: "BLG 3:1 T1",
+    result: "胜",
+    title: "520 淘汰 T1，LPL 提前锁定 MSI 决赛",
+    summary:
+      "BLG 在 2023 MSI 败者组决赛 3:1 击败 T1，队史首次打进 MSI 总决赛，也让当届 MSI 决赛变成 LPL 内战。",
+    tags: ["MSI 2023", "淘汰 T1", "总决赛席位"],
+    note: "这场是 BLG 2023 年国际赛叙事最出圈的一战。",
+    image: "https://img.3dmgame.com/uploads/images/news/20230521/1684625923_998299.jpg",
+    imageAlt: "BLG 3:1 淘汰 T1 晋级 MSI 决赛相关图片",
+    imageCaption: "2023 MSI 败者组决赛，BLG 3:1 淘汰 T1 晋级总决赛。",
+    sourceLabel: "图片来源：3DMGAME",
+    sourceUrl: "https://www.3dmgame.com/news/202305/3869623.html",
+    detail:
+      "T1 在上半区先后击败 MAD 与 Gen.G，随后被 JDG 打入败者组。BLG 则在败者组连续击败 G2、Gen.G 后与 T1 相遇。面对 Faker 领衔的 T1，BLG 以 3:1 拿下系列赛，第一次站上 MSI 总决赛舞台。",
+    moments: ["第一局 BLG 先拿下，为整场系列赛建立了心理优势。", "T1 第三局扳回一城后，BLG 没有让系列赛进入第五局，而是在第四局直接终结比赛。", "这场胜利让 JDG 与 BLG 会师总决赛，LPL 提前锁定 2023 MSI 冠亚军。"],
+    gallery: [
+      {
+        src: "https://img.3dmgame.com/uploads/images/news/20230521/1684625923_998299.jpg",
+        alt: "BLG 3:1 T1 晋级 MSI 决赛配图",
+        caption: "BLG 3:1 淘汰 T1 的晋级图",
+        source: "3DMGAME",
+        url: "https://www.3dmgame.com/news/202305/3869623.html",
+      },
+      {
+        src: "https://img.3dmgame.com/uploads/images/news/20230521/1684625931_625841.jpg",
+        alt: "BLG 2023 MSI 晋级总决赛相关图片",
+        caption: "BLG 晋级 MSI 总决赛相关图",
+        source: "3DMGAME",
+        url: "https://www.3dmgame.com/news/202305/3869623.html",
+      },
+      {
+        src: "https://img.3dmgame.com/uploads/images/news/20230521/1684625944_435220.jpg",
+        alt: "BLG 2023 MSI 相关报道配图",
+        caption: "BLG 2023 MSI 后段报道配图",
+        source: "3DMGAME",
+        url: "https://www.3dmgame.com/news/202305/3869623.html",
+      },
+    ],
+  },
+  {
     slug: "2023-worlds-gen-g",
     date: "2023-11-03",
     tournament: "Worlds",
@@ -572,6 +662,8 @@ const buttons = document.querySelectorAll(".filter-button");
 const count = document.querySelector("#battle-count");
 
 const fallbackImages = {
+  "2023-msi-gen-g": "assets/battles/2023-msi-gen-g.svg",
+  "2023-msi-t1": "assets/battles/2023-msi-t1.svg",
   "2023-worlds-gen-g": "assets/battles/2023-worlds-gen-g.svg",
   "2024-lpl-spring-tes": "assets/battles/2024-lpl-spring-tes.svg",
   "2024-msi-t1-upper": "assets/battles/2024-msi-t1-31.svg",

@@ -1131,10 +1131,39 @@ if (SpeechRecognition) {
   assistantMic.hidden = true;
 }
 
-window.setInterval(() => {
-  if (assistant.dataset.mood !== "idle" || assistant.classList.contains("is-speaking")) return;
-  assistant.classList.add("is-auto-blinking");
-  window.setTimeout(() => assistant.classList.remove("is-auto-blinking"), 180);
-}, 4600);
+function scheduleAssistantBlink() {
+  const delay = 2800 + Math.random() * 3400;
+  window.setTimeout(() => {
+    if (assistant.dataset.mood === "idle" && !assistant.classList.contains("is-speaking")) {
+      assistant.classList.add("is-auto-blinking");
+      window.setTimeout(() => assistant.classList.remove("is-auto-blinking"), 170);
+    }
+    scheduleAssistantBlink();
+  }, delay);
+}
+
+function scheduleAssistantPerformance() {
+  const delay = 6200 + Math.random() * 5200;
+  window.setTimeout(() => {
+    const isBusy = assistant.classList.contains("is-speaking") ||
+      assistant.dataset.mood === "thinking" ||
+      assistant.dataset.mood === "listening";
+
+    if (!isBusy) {
+      const moods = ["happy", "surprised", "victory", "idle"];
+      const mood = moods[Math.floor(Math.random() * moods.length)];
+      const pose = Math.random() > 0.48 ? "is-pose-cheer" : "is-pose-sway";
+      assistant.classList.remove("is-pose-cheer", "is-pose-sway");
+      void assistant.offsetWidth;
+      assistant.classList.add(pose);
+      setAssistantMood(mood, 2300);
+      window.setTimeout(() => assistant.classList.remove(pose), 2700);
+    }
+
+    scheduleAssistantPerformance();
+  }, delay);
+}
 
 setAssistantMood("idle", 0);
+scheduleAssistantBlink();
+scheduleAssistantPerformance();

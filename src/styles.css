@@ -1103,8 +1103,12 @@ main {
 
 /* Full-body Hoshi assistant */
 .assistant-shell {
+  top: 50%;
+  right: 16px;
   width: 230px;
   height: 320px;
+  bottom: auto;
+  transform: translateY(-50%);
 }
 
 .assistant-shell.is-open {
@@ -1133,10 +1137,13 @@ main {
   border: 4px solid #fff;
   border-radius: 8px;
   box-shadow: 0 18px 42px rgba(7, 17, 31, 0.34), 0 0 0 3px var(--cyan);
-  transition: transform 180ms ease, box-shadow 180ms ease;
+  transform-origin: 54% 84%;
+  animation: assistant-breathe 4.8s ease-in-out infinite;
+  transition: box-shadow 180ms ease;
 }
 
 .expression-frame {
+  z-index: 1;
   position: absolute;
   inset: 0;
   width: 100%;
@@ -1144,6 +1151,28 @@ main {
   object-fit: contain;
   opacity: 0;
   transition: opacity 140ms ease;
+}
+
+.assistant-hair-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: block;
+  pointer-events: none;
+  background: url("../assets/assistant/hoshi-open.png") center / 100% 100% no-repeat;
+  will-change: transform;
+}
+
+.hair-layer-back {
+  clip-path: polygon(58% 18%, 100% 22%, 100% 72%, 75% 66%, 64% 48%, 62% 33%);
+  transform-origin: 59% 33%;
+  animation: assistant-hair-drift 3.6s ease-in-out infinite alternate;
+}
+
+.hair-layer-front {
+  clip-path: polygon(6% 21%, 37% 17%, 42% 25%, 36% 40%, 22% 56%, 8% 43%);
+  transform-origin: 48% 27%;
+  animation: assistant-hair-float 4.3s ease-in-out infinite alternate;
 }
 
 .expression-idle {
@@ -1169,7 +1198,6 @@ main {
 
 .assistant-launcher:hover .assistant-character-launcher,
 .assistant-launcher:focus-visible .assistant-character-launcher {
-  transform: translateY(-6px);
   box-shadow: 0 22px 48px rgba(7, 17, 31, 0.38), 0 0 0 4px var(--pink);
 }
 
@@ -1226,10 +1254,24 @@ main {
   height: 100%;
   min-height: 0;
   background: transparent;
+  transform-origin: 52% 88%;
+  animation: assistant-breathe 4.8s ease-in-out infinite;
 }
 
 .assistant-character-stage .expression-frame {
   padding: 0 14px;
+}
+
+.assistant-character-stage .assistant-hair-layer {
+  inset: 0 14px;
+}
+
+.assistant-shell.is-pose-cheer .assistant-character {
+  animation: assistant-pose-cheer 2.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.assistant-shell.is-pose-sway .assistant-character {
+  animation: assistant-pose-sway 2.6s ease-in-out;
 }
 
 .assistant-expression-picker {
@@ -1318,6 +1360,37 @@ main {
   to { filter: drop-shadow(0 0 12px rgba(91, 224, 255, 0.72)); }
 }
 
+@keyframes assistant-breathe {
+  0%, 100% { transform: translateY(0) scale(1); }
+  48% { transform: translateY(-2px) scale(1.008, 1.014); }
+  62% { transform: translateY(-1px) scale(1.004, 1.008); }
+}
+
+@keyframes assistant-hair-drift {
+  0% { transform: rotate(-0.45deg) translateX(-1px); }
+  52% { transform: rotate(0.75deg) translate(2px, -1px); }
+  100% { transform: rotate(-0.1deg) translateX(1px); }
+}
+
+@keyframes assistant-hair-float {
+  0% { transform: rotate(0.35deg) translateY(0); }
+  55% { transform: rotate(-0.65deg) translate(-1px, -2px); }
+  100% { transform: rotate(0.15deg) translate(1px, -1px); }
+}
+
+@keyframes assistant-pose-cheer {
+  0%, 100% { transform: translateY(0) rotate(0) scale(1); }
+  28% { transform: translateY(-12px) rotate(-1.2deg) scale(1.018); }
+  46% { transform: translateY(-5px) rotate(0.8deg) scale(1.01); }
+  68% { transform: translateY(-9px) rotate(-0.45deg) scale(1.014); }
+}
+
+@keyframes assistant-pose-sway {
+  0%, 100% { transform: rotate(0) translateX(0); }
+  28% { transform: rotate(1.15deg) translateX(3px); }
+  62% { transform: rotate(-0.85deg) translateX(-2px); }
+}
+
 @media (max-width: 760px) {
   .assistant-panel {
     grid-template-columns: minmax(220px, 250px) minmax(330px, 1fr);
@@ -1327,7 +1400,8 @@ main {
 @media (max-width: 600px) {
   .assistant-shell {
     right: 8px;
-    bottom: 8px;
+    top: 50%;
+    bottom: auto;
     width: 164px;
     height: 230px;
   }
@@ -1419,6 +1493,13 @@ main {
 
   .assistant-shell[data-mood="listening"] .assistant-character-stage,
   .assistant-shell.is-speaking .assistant-character-stage {
+    animation: none;
+  }
+
+  .assistant-character,
+  .assistant-hair-layer,
+  .assistant-shell.is-pose-cheer .assistant-character,
+  .assistant-shell.is-pose-sway .assistant-character {
     animation: none;
   }
 }
